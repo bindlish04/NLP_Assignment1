@@ -7,7 +7,6 @@ Part-of-Speech tagging using a Hidden Markov Model and the Viterbi algorithm on 
 ## Project Files
 
 ```
-solution/
 ├── PS4_POS_Tagging_HMM.ipynb      # Main notebook (submission file)
 ├── hmm_pos_tagger.py              # HMM + Viterbi implementation
 ├── Report_PS4_POS_Tagging_HMM.md  # Report template → convert to PDF before submitting
@@ -41,7 +40,7 @@ Follow these steps after cloning the repository on your machine.
 
 ```bash
 git clone https://github.com/bindlish04/NLP_Assignment1.git
-cd NLP_Assignment1/solution
+cd NLP_Assignment1
 ```
 
 ---
@@ -61,7 +60,6 @@ This script:
 **Windows (PowerShell) alternative:**
 
 ```powershell
-cd solution
 python -m pip install -r requirements.txt
 python -c "import nltk; nltk.download('brown'); nltk.download('punkt'); nltk.download('punkt_tab')"
 ```
@@ -108,7 +106,6 @@ In Jupyter: **Kernel → Restart & Run All** to regenerate all outputs.
 ## Manual Setup (Without Scripts)
 
 ```bash
-cd solution
 python3 -m pip install -r requirements.txt
 python3 -c "import nltk; nltk.download('brown')"
 python3 -m jupyter nbconvert --to notebook --execute --inplace PS4_POS_Tagging_HMM.ipynb
@@ -131,7 +128,7 @@ unzip -o ~/nltk_data/corpora/brown.zip -d ~/nltk_data/corpora/
 
 ### `ModuleNotFoundError: hmm_pos_tagger`
 
-Make sure you are inside the `solution/` folder when running the notebook or scripts. The notebook imports `hmm_pos_tagger.py` from the same directory.
+Make sure you are in the repository root folder when running the notebook or scripts. The notebook imports `hmm_pos_tagger.py` from the same directory.
 
 ### `jupyter: command not found`
 
@@ -142,7 +139,7 @@ python3 -m jupyter notebook PS4_POS_Tagging_HMM.ipynb
 
 ### Notebook runs but plots are blank
 
-Re-run the visualization cells (Task 1 and Task 4) or execute `./run.sh` again. Plots are saved as `pos_frequency_distribution.png` and `oov_confusion_matrix.png` in the `solution/` folder.
+Re-run the visualization cells (Task 1 and Task 4) or execute `./run.sh` again. Plots are saved as `pos_frequency_distribution.png` and `oov_confusion_matrix.png` in the repo root.
 
 ### Different results from teammates
 
